@@ -1,0 +1,24 @@
+{
+  "name": "teste1-qa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guustavosantoos/teste1-qa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/guustavosantoos/teste1-qa/issues"
+  },
+  "homepage": "https://github.com/guustavosantoos/teste1-qa#readme",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "cypress": "^15.0.0"
+  }
+}
